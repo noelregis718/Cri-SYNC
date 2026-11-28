@@ -1,0 +1,62 @@
+[
+  {
+    "run_id": "LIVE_B0_PERIODIC_FIFO",
+    "policy": "B0_PERIODIC_FIFO",
+    "sender_addr": "127.0.0.1:ephemeral",
+    "forwarder_addr": "127.0.0.1:62311",
+    "sink_addr": "127.0.0.1:62310",
+    "total_events": 78,
+    "packets_sent": 78,
+    "packets_held_yielded": 0,
+    "forwarder_packets_in": 78,
+    "forwarder_packets_forwarded": 78,
+    "forwarder_packets_dropped": 0,
+    "sink_packets_received": 78,
+    "total_bytes_sent": 30935,
+    "rule_churn": 6,
+    "infeasible_decisions": 0,
+    "mean_e2e_latency_ms": 299.769,
+    "p99_e2e_latency_ms": 482.101,
+    "emergency_p99_ms": 475.337,
+    "emergency_dmr": 0.9667,
+    "jsonl_log": "C:\\Users\\noelr\\OneDrive\\Desktop\\CriSYNC\\CriSync-SDN\\results\\raw_runs\\LIVE_B0_PERIODIC_FIFO_B0_PERIODIC_FIFO_deliveries.jsonl",
+    "sample_packets": [
+      "  [UDP TX] seq=0001 ECG_001  class=emergency -> PATH_A/Q1 action=SEND (434 B)",
+      "  [UDP TX] seq=0002 PPG_002  class=elevated  -> PATH_A/Q1 action=SEND (372 B)",
+      "  [UDP TX] seq=0003 PPG_003  class=elevated  -> PATH_A/Q1 action=SEND (372 B)",
+      "  [UDP TX] seq=0004 RESP_004 class=stable    -> PATH_A/Q1 action=SEND (363 B)",
+      "  [UDP TX] seq=0005 RESP_005 class=stable    -> PATH_A/Q1 action=SEND (363 B)",
+      "  [UDP TX] seq=0006 RESP_006 class=stable    -> PATH_A/Q1 action=SEND (363 B)"
+    ]
+  },
+  {
+    "run_id": "LIVE_CS_CRISYNC_SDN",
+    "policy": "CS_CRISYNC_SDN",
+    "sender_addr": "127.0.0.1:ephemeral",
+    "forwarder_addr": "127.0.0.1:55791",
+    "sink_addr": "127.0.0.1:55790",
+    "total_events": 78,
+    "packets_sent": 78,
+    "packets_held_yielded": 0,
+    "forwarder_packets_in": 78,
+    "forwarder_packets_forwarded": 77,
+    "forwarder_packets_dropped": 1,
+    "sink_packets_received": 77,
+    "total_bytes_sent": 31337,
+    "rule_churn": 8,
+    "infeasible_decisions": 0,
+    "mean_e2e_latency_ms": 277.663,
+    "p99_e2e_latency_ms": 668.145,
+    "emergency_p99_ms": 90.494,
+    "emergency_dmr": 0.0,
+    "jsonl_log": "C:\\Users\\noelr\\OneDrive\\Desktop\\CriSYNC\\CriSync-SDN\\results\\raw_runs\\LIVE_CS_CRISYNC_SDN_CS_CRISYNC_SDN_deliveries.jsonl",
+    "sample_packets": [
+      "  [UDP TX] seq=0001 ECG_001  class=emergency -> PATH_A/Q3 action=SEND (431 B)",
+      "  [UDP TX] seq=0002 PPG_002  class=elevated  -> PATH_C/Q2 action=REROUTE (375 B)",
+      "  [UDP TX] seq=0003 PPG_003  class=elevated  -> PATH_C/Q2 action=REROUTE (375 B)",
+      "  [UDP TX] seq=0004 RESP_004 class=stable    -> PATH_C/Q1 action=REROUTE (366 B)",
+      "  [UDP TX] seq=0005 RESP_005 class=stable    -> PATH_C/Q1 action=REROUTE (366 B)",
+      "  [UDP TX] seq=0006 RESP_006 class=stable    -> PATH_C/Q1 action=REROUTE (366 B)"
+    ]
+  }
+]

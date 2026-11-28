@@ -1,0 +1,30 @@
+{
+  "gbdt_q95_test": {
+    "alpha": 0.95,
+    "n_samples": 36,
+    "pinball_loss": 1.0878299081512148,
+    "empirical_coverage": 1.0,
+    "coverage_error": 0.050000000000000044,
+    "false_safe_rate": 0.0
+  },
+  "gbdt_q99_test": {
+    "alpha": 0.99,
+    "n_samples": 36,
+    "pinball_loss": 1.0726705824719935,
+    "empirical_coverage": 1.0,
+    "coverage_error": 0.010000000000000009,
+    "false_safe_rate": 0.0
+  },
+  "rolling_q99_test": {
+    "alpha": 0.99,
+    "n_samples": 36,
+    "pinball_loss": 2.7795783333333333,
+    "empirical_coverage": 0.8333333333333334,
+    "coverage_error": 0.15666666666666662,
+    "false_safe_rate": 0.16666666666666666
+  },
+  "kappa": {
+    "kappa_95": 10.069609276023158,
+    "kappa_99": -9.694483269467884
+  }
+}

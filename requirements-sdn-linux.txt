@@ -1,0 +1,7 @@
+# Linux / Ubuntu 22.04 LTS SDN Data-Plane Dependencies (Phase 2B)
+# System packages required on Ubuntu 22.04:
+#   sudo apt-get update && sudo apt-get install -y mininet openvswitch-switch iperf3 tcpdump tshark
+# Python 3.10/3.11 environment recommended for Ryu 4.34:
+-r requirements.txt
+ryu==4.34
+eventlet>=0.33.3,<0.35.0
